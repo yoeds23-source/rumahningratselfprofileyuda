@@ -2,7 +2,7 @@
  * KONFIGURASI UTAMA:
  * Ubah nomor berikut menjadi nomor WhatsApp Anda (awali dengan 62).
  */
-const DEFAULT_ADMIN_WA = "6287831911321"; // Ganti dengan nomor WhatsApp admin Anda
+const DEFAULT_ADMIN_WA = "6285795790749"; // Ganti dengan nomor WhatsApp admin Anda
 
 const activeAdminWa = DEFAULT_ADMIN_WA;
 
